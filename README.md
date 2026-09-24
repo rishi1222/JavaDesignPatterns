@@ -12,10 +12,10 @@ Creational Design Patterns address this issue by decoupling the client entirely 
 
 In this article, we’ll discuss four types of Creational Design Pattern:
 
-Singleton – Ensures that at most only one instance of an object exists throughout application
-Factory Method – Creates objects of several related classes without specifying the exact object to be created
-Abstract Factory – Creates families of related dependent objects
-Builder – Constructs complex objects using step-by-step approach
+-- Singleton – Ensures that at most only one instance of an object exists throughout application
+-- Factory Method – Creates objects of several related classes without specifying the exact object to be created
+-- Abstract Factory – Creates families of related dependent objects
+-- Builder – Constructs complex objects using step-by-step approach
 
 
 Structural Design Pattern
