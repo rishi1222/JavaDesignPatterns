@@ -1,21 +1,22 @@
 package BehaviouralDesignPattern.StrategyPattern;
 
-// Client.java
+import java.util.Arrays;
+
 public class Client {
     public static void main(String[] args) {
-        // Create SortingContext with BubbleSortStrategy
         SortingContext sortingContext = new SortingContext(new BubbleSortStrategy());
         int[] array1 = {5, 2, 9, 1, 5};
-        sortingContext.performSort(array1); // Output: Sorting using Bubble Sort
+        sortingContext.performSort(array1);
+        System.out.println("Bubble sort: " + Arrays.toString(array1));
 
-        // Change strategy to MergeSortStrategy
         sortingContext.setSortingStrategy(new MergeSortStrategy());
         int[] array2 = {8, 3, 7, 4, 2};
-        sortingContext.performSort(array2); // Output: Sorting using Merge Sort
+        sortingContext.performSort(array2);
+        System.out.println("Merge sort: " + Arrays.toString(array2));
 
-        // Change strategy to QuickSortStrategy
         sortingContext.setSortingStrategy(new QuickSortStrategy());
         int[] array3 = {6, 1, 3, 9, 5};
-        sortingContext.performSort(array3); // Output: Sorting using Quick Sort
+        sortingContext.performSort(array3);
+        System.out.println("Quick sort: " + Arrays.toString(array3));
     }
 }

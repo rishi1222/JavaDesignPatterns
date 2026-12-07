@@ -1,7 +1,7 @@
 /**
  * Created by rishikapoor on 13/03/2017.
  * Decorator Pattern
- *  Decorator pattern is is used to modify the functionality of an object at runtime. At the same time other instances of the same class will not be affected
+ *  Decorator pattern is used to modify the functionality of an object at runtime. At the same time other instances of the same class will not be affected
  *  by this, so individual object gets the modified behaviour. Decorator pattern is one of the structural design pattern (such as Adapter Design Pattern,
  *  Bridge Design Pattern, Composite Pattern) and uses abstract classes or interface with composition to implement.
  *
