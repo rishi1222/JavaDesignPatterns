@@ -39,6 +39,12 @@
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StatePattern/TVRemote.java
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StatePattern/TVStartState.java
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StatePattern/TVStopState.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/ApiKeyAuth.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/Authentication.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/AuthenticationTest.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/HttpBasicAuth.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/OAuth.java
+/home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Authentication/Pair.java
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/BubbleSortStrategy.java
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/Client.java
 /home/rkapoor/IdeaProjects/JavaDesignPatterns/src/main/java/BehaviouralDesignPattern/StrategyPattern/MergeSortStrategy.java
