@@ -1,2 +1,35 @@
+# IntelliJ IDEA
 .idea/
+*.iml
+
+# Maven and Java build output
 target/
+*.class
+
+# Eclipse metadata
+.classpath
+.project
+.settings/
+
+# NetBeans metadata and build output
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/dist/
+/.nb-gradle/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and patch temporary files
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# JVM crash reports
+hs_err_pid*.log
+replay_pid*.log
